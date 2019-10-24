@@ -1,0 +1,71 @@
+Les compétences d'agents ont un grade de un à 5. Elles sont groupées par thème pour clarifier et simplifier le système de création aléatoire.
+
+## Truanderie
+* Détrousser/vol à la tire
+* S'introduire
+* Assassinat
+* Joueur professionnel
+* Discrétion
+
+## Bourgeois
+* Marchandage
+
+## Érudition
+* Science
+* Médecine
+* Connaissance des lois et coutumes
+* Perspicacité
+* Apothicaire
+
+## Noblesse
+* élégance
+* éloquence
+* équitation
+* titré (nombreux privilèges et bonus relationnel)
+* étiquette de la cour et noblesse
+
+## Saltimbanque
+* Acteur
+* Baratineur
+* Séduction (défaut coureur de jupons)
+* Chant
+* Danse
+
+## Guerrier
+* Escrime/duel
+* Art de la guerre
+* Tir
+* Bagarre
+
+## Ingénieur
+* Exlosifs
+* Construction
+
+## Travailleur
+* Cuisinier
+* Dressage
+* Canotier
+
+## Physique
+* Adroit
+* Fort
+* Résistant
+* Athlétisme
+* Agilité
+
+## Aventurier
+* Orientation
+* Pistage
+* Survie en milieu hostile
+* Navigation (défaut appel du large)
+
+## Magicien
+* Herboriste
+* Enchanteur
+* Rabouteur
+* Alchimiste
+
+## Révolutionnaire
+* Répurgateur
+* étiquette républicain
+* Prêtre
