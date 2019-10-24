@@ -9,6 +9,7 @@ Les compétences d'agents ont un grade de un à 5. Elles sont groupées par thè
 
 ## Bourgeois
 * Marchandage
+* Diplomatie
 
 ## Érudition
 * Science
@@ -16,6 +17,7 @@ Les compétences d'agents ont un grade de un à 5. Elles sont groupées par thè
 * Connaissance des lois et coutumes
 * Perspicacité
 * Apothicaire
+* Écriture
 
 ## Noblesse
 * élégance
