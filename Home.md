@@ -6,5 +6,5 @@ Actions de jeu
 
 Visualisation
 
-Agents
+[Agents](Agents)
 
