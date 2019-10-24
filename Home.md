@@ -2,6 +2,8 @@ Jeu d'intrigue, de création de réseau, de complot, pour arriver au pouvoir sup
 
 [Thème](Thème)
 
+[Déroulement](Déroulement)
+
 Actions de jeu
 
 Visualisation
