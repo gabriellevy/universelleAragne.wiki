@@ -1,0 +1,3 @@
+Un événement de mission est une sous partie de mission qui a une durée (en jour?). Ils ont aussi une suite d'[effets de missions](effets-de-missions) qu'on considère comme simultanés et qui sont appliqués aux agents. Ce sont ces effets qui déterminent comment se déroule l'événement, si il est "réussi" et si on passera à l'événement suivant au prochain tour.
+
+L'événement le plus courant sera un temps de trajet qui sera nécessaire à partir du moment où la mission se passe en dehors de Paris. Souvent ces temps n'auront qu'une durée sans risque ou avec un risque très faible.
