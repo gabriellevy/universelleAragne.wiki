@@ -1,0 +1,1 @@
+Les missions sont déclenchée par un joueur. Elles ont un objectif précis et une liste d'[agents](Agents) précise y participe. Ils contiennent une liste d'[événements de mission](Événements-de-mission) qui sont exécutés l'un derrière l'autre.
