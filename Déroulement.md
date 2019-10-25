@@ -1,4 +1,4 @@
-Tour apr tour ou temps réel ? Le tour par tour rend tout ça bien plus conceptualisable...?
+Tour par tour ou temps réel ? Le tour par tour rend tout ça bien plus conceptualisable...? En attendant on référencera le temps qui passe par le terme "jour" en partant du principe que si il s'agit de tours ils durent un jour.
 
 # "Tour" de jeu
 * les missions en cours progressent et éventuellement finissent
