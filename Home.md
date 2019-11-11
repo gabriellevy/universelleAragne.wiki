@@ -10,15 +10,22 @@ Visualisation
 
 [Espionnage & renseignement](Espionnage-&-renseignement)
 
+--
+
 [Éléments d'influence](Éléments-d'influence)
+
+[Personnages](Personnage-d'influence)
 
 [Agents](Agents)
 
 [Missions](Missions)
 
----
+--
+
 [Interface](Interface)
----
+
+--
+
 [Influences](Influences)
 
 [Idées en vrac](Idées-en-vrac)
