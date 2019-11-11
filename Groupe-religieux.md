@@ -1,0 +1,3 @@
+Le groupe religieux est un [Élément d'influence](Éléments-d'influence) particulier qui  contrôle au moins en partie une religion. Le contrôler donne automatiquement un bonus d'influence par tour sur tous ses fidèles.
+
+Si on possède un groupe religieux on accède normalement à ses agents prêtres prosélytes et on débloque alors les missions de conversion religieuse contre tous les personnages d'une autre religion sur lesquelles on a assez de renseignements.
