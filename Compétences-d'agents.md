@@ -1,4 +1,4 @@
-Les compétences d'agents ont un grade de un à 5. Elles sont groupées par thème pour clarifier et simplifier le système de création aléatoire.
+Les compétences d'[Agents](Agents) ont un grade de un à 5. Elles sont groupées par thème pour clarifier et simplifier le système de création aléatoire.
 
 ## Truanderie
 * Détrousser/vol à la tire
