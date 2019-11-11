@@ -76,5 +76,6 @@ Les compétences d'agents ont un grade de un à 5. Elles sont groupées par thè
 * étiquette républicaine
 
 ## Religion
-* Prêtre
+* Prosélyte : avoir une religion contrôlée au moins en partie et un prosélyte de cette religion rend disponible des missions de conversions religieuse sur les personnages d'influence. Ce sont des missions peu risquées qui rapportent un peu d'influence sur la cible sans trop de risque. Elles peuvent par contre être très longues car il faudra approcher la personne puis gagner sa confiance et ensuite tenter la conversion.
+* Prêtre : 
 * Miracles
