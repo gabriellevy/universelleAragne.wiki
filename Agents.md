@@ -1,6 +1,6 @@
-Les agents sont des personnages totalement sous le contrôle du joueur pour une raison ou pour une autre mais en particulier parce qu'ils sont payés ou très proches (famille).
+Les agents sont des personnages totalement sous le contrôle du joueur pour une raison ou pour une autre mais en particulier parce qu'ils sont payés ou sont personnellement très proches de lui(famille). Eventuellement parce qu'il a réussi à prendre le contrôle d'eux en les dominant d'une manière ou d'une autre.
 
-On leur confie des [missions](missions) qui sont l'action principale que le joueur peut enclencher pour progresser dans le jeu.
+On leur confie des [missions](missions) qui sont l'action principale que le joueur peut enclencher pour progresser dans le jeu. Ces missions, selon que l'agent a les compétences et la chance requises, seront réussies ou ratées et pourront avoir des effets positifs ou négatifs sur l'agent lui même (nouvelles compétences, belssure, capture...)
 
 Chaque agent est défini par une liste de [compétences](Compétences-d'agents) groupées par thèmes et qui détermineront diverses choses mais en particulier sa compétence dans telle ou telle mission. On peut aussi envisager qu'ils aient des [défauts](Défauts-d'agents) à la darkest dungeon qu'ils développent aléatoirement ou via leurs missions.
 
