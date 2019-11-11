@@ -16,4 +16,9 @@ Visualisation
 
 [Missions](Missions)
 
+---
 [Interface](Interface)
+---
+[Influences](Influences)
+
+[Idées en vrac](Idées-en-vrac)
