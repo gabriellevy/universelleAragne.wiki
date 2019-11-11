@@ -1,1 +1,3 @@
-En théorie ce jeu doit être la mise en place d'un système adaptable dans divers thèmes mais pour l'exemple et en vue d'une éventuelle réalisation je vais partir sur mon thème du moment c'est à dire la révolution française élargie comme dans [destin révolution](https://github.com/gabriellevy/destinRevolution/wiki) qui estg une bonne source de référence sur cet univers.
+En théorie ce jeu doit être la mise en place d'un système adaptable dans divers thèmes mais pour l'exemple et en vue d'une éventuelle réalisation je vais partir sur mon thème du moment c'est à dire la révolution française élargie comme dans [destin révolution](https://github.com/gabriellevy/destinRevolution/wiki) qui est une bonne source de référence sur cet univers.
+
+[Autres idées de thèmes et d'objectifs](Thèmes-alternatifs)
