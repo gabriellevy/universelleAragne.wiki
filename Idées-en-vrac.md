@@ -1,0 +1,1 @@
+Créer un système de "verrouillage" des personnages qu'on a dominé complètement depuis un certain temps. Ils ne peuevnt plus être libéré et nous obéissent dorénavant au doigt et à l'oeil comme si il nous avaient vendu notre âme. -> exemple de visualisation créer un système de cages qui tombent sur eux .
