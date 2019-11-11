@@ -1,3 +1,5 @@
+* [Les liens](Affichage-des-liens) entre éléments d'influence
+
 Idées en vrac : 
 
 * les éléments liés les uns aux autres par une relation importante seraient reliés par un ligne matérialisant le type de lien. Le résultat serait une sorte de vue "galactique" des éléments qu'on pourrait zoumer et dézoumer. Un lien important étant par exemple un lien familial, être employé dans un groupe, être à au moins 50% sous le contrôlé d'un autre élément...
