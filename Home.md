@@ -22,10 +22,13 @@ Visualisation
 
 --
 
+## Graphisme
 [Interface](Interface)
 
 --
 
+## Divers, bonus
 [Influences](Influences)
 
 [Idées en vrac](Idées-en-vrac)
+
