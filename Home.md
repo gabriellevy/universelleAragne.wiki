@@ -8,6 +8,8 @@ Actions de jeu
 
 Visualisation
 
+[Éléments d'influence](Éléments-d'influence)
+
 [Agents](Agents)
 
 [Missions](Missions)
