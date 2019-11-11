@@ -8,7 +8,7 @@ Actions de jeu
 
 Visualisation
 
-[Espionnage](Espionnage)
+[Espionnage & renseignement](Espionnage-&-renseignement)
 
 [Éléments d'influence](Éléments-d'influence)
 
