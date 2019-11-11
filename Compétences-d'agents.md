@@ -51,6 +51,7 @@ Les compétences d'agents ont un grade de un à 5. Elles sont groupées par thè
 * Cuisinier
 * Dressage
 * Canotier
+* **Syndicaliste :** doit être affilié à un syndicat (ou une corporation). Peut déclencher des grèves et autres effets dans les entreprises infiltrées par le syndicat. Peut aussi simplement augmenter l'influence de son organisation dans une entreprise quelconque.
 
 ## Physique
 * Adroit
