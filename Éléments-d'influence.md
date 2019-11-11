@@ -2,6 +2,4 @@ Ce type d'objet de jeu est une abstraction qui regroupe tous les éléments sur 
 
 Il peut s'agir : 
 * de personnages (des humains individuels). Certains personnages peuvent être des [Agents](Agents) potentiels.
-* des entreprises
-* des fondations
-* des sociétés secrètes
+* de [groupes](groupes) (entreprises, fondations, sociétés secrètes...)
