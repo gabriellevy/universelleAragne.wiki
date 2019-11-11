@@ -3,3 +3,5 @@
 * Crusader king : espionnage, influence, système de conseil avec missions, mariages etc
 
 * Dungeon keeper pour l'ambiance et le sentiment de domination et d'exension du pouvoir
+
+* X COM 2 pour la gestion des agents et de la base
